@@ -156,6 +156,7 @@ export default {
         let trophy = '   ';
         if (
           (this.showExpected && data === this.expected?.trim()) ||
+          (this.showExpected && this.showAlt1 && data === this.alt1?.trim()) ||
           (!this.showExpected && data.length === this.smallest)
         ) {
           trophy = '🏆 ';
