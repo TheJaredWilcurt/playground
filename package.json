@@ -19,11 +19,11 @@
   "dependencies": {
     "@codemirror/autocomplete": "^6.20.4",
     "@codemirror/lang-css": "^6.3.1",
-    "@codemirror/lang-markdown": "^6.5.2",
+    "@codemirror/lang-markdown": "^6.5.3",
     "@codemirror/view": "^6.44.2",
     "@sarap422/font-dinish": "^1.0.6",
     "@shikijs/langs": "^4.6.0",
-    "@thejaredwilcurt/csslop": "^0.0.71",
+    "@thejaredwilcurt/csslop": "^0.0.72",
     "buffer": "^6.0.3",
     "clean-css": "^5.3.3",
     "codemirror": "^6.0.2",
