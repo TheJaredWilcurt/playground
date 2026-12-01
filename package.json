@@ -66,6 +66,10 @@
     "vite-plugin-node-polyfills": "^0.28.0",
     "vite-plugin-vue-devtools": "^8.2.1"
   },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/TheJaredWilcurt/playground.git"
+  },
   "allowScripts": {
     "@parcel/watcher@2.6.0": true,
     "unrs-resolver@1.12.2": true
