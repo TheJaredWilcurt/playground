@@ -26,7 +26,8 @@
 </template>
 
 <script>
-import cssnanoPresetAdvanced from 'cssnano-preset-advanced';
+/* eslint-disable-next-line import-x/extensions */
+import advancedPreset from 'cssnano/presets/advanced';
 import postcss from 'postcss';
 
 import { dependencies } from '../../../package.json' with { type: 'json' };
@@ -35,33 +36,21 @@ import minifierMixin from '@/helpers/minifierMixin.js';
 
 const version = dependencies.cssnano.replace('^', '');
 
-function createPluginsCache () {
+function cacheCssnano () {
   // These settings should exactly match those used in css-minify-tests
-  const settings = {
+  const disable = [
     // Removes @font-face declarations that are commonly used in other files
-    discardUnused: false,
+    'discardUnused',
     // Deletes duplicate keyframes and redirects keyframe references
-    mergeIdents: false,
+    'mergeIdents',
     // Replaces keyframe names with "a"
-    reduceIdents: false,
+    'reduceIdents',
     // Changes `z-index: 5000` to `z-index: 1`
-    zindex: false
-  };
-  const nanoPlugins = cssnanoPresetAdvanced(settings).plugins;
-  const postcssPlugins = [];
-  for (const plugin of nanoPlugins) {
-    const [processor, options] = plugin;
-    const shouldInclude = !(
-      typeof(options) === 'object' &&
-      options.exclude
-    );
-    if (shouldInclude) {
-      postcssPlugins.push(processor(options));
-    }
-  }
-  return postcssPlugins;
+    'zindex'
+  ];
+  return advancedPreset({ disable });
 }
-const postcssPlugins = createPluginsCache();
+const postcssPlugins = cacheCssnano();
 
 export default {
   name: 'MinCssnano',
@@ -72,7 +61,7 @@ export default {
   methods: {
     runner: function (input) {
       return new Promise((resolve, reject) => {
-        postcss(postcssPlugins)
+        postcss({ plugins: postcssPlugins })
           .process(input, { from: './playground.css' })
           .then((result) => resolve(result))
           .catch((error) => reject(error));
