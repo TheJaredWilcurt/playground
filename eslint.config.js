@@ -31,6 +31,7 @@ const config = [
     // project specific rules/settings
     rules: {
       'import-x/no-unresolved': 'off',
+      'import-x/no-unused-modules': 'off',
       'vuejs-accessibility/label-has-for': [
         'error',
         {
