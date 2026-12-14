@@ -37,6 +37,11 @@
         <button
           v-if="!showAlt1"
           class="playground-stepper"
+          @click="showExpected = false"
+        >-</button>
+        <button
+          v-if="!showAlt1"
+          class="playground-stepper"
           @click="showAlt1 = true;setWinners()"
         >+</button>
       </ExpectedInput>
@@ -345,6 +350,7 @@ export default {
   height: 16px;
   border: 0px;
   border-radius: 0px 8px 8px 8px;
+  margin: 0px 0px 0px 3px;
   padding: 0px 8px 0px 8px;
   line-height: 10px;
 }

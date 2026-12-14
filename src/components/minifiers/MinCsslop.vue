@@ -8,7 +8,7 @@
         @click="updateLink"
         @focus="updateLink"
         @keydown="updateLink"
-        @mouseOver="updateLink"
+        @mouseOver.stop.prevent="updateLink"
       >
         <img
           alt="CSSLOP logo"
@@ -42,7 +42,12 @@ export default {
   methods: {
     updateLink: function () {
       const url = new URL(window.location);
-      this.link = BASE_URL + '?v=' + url.searchParams.get('v');
+      const value = url.searchParams.get('v');
+      if (value) {
+        this.link = BASE_URL + '?v=' + value;
+      } else {
+        this.link = BASE_URL;
+      }
     },
     minify: function () {
       let start = new Date();
@@ -54,6 +59,7 @@ export default {
       let end = new Date();
       this.duration = end - start;
       this.loading = false;
+      this.updateLink();
     }
   },
   created: function () {
