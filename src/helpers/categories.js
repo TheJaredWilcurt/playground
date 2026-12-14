@@ -41,6 +41,7 @@ export const categories = [
   'starting-style',
   'supports',
   'svg',
+  'tooling',
   'transforms',
   'values',
   'vendors',
