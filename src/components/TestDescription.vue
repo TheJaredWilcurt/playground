@@ -181,7 +181,10 @@ export default {
     descriptionOverflows: function () {
       return this.descriptionLines
         .filter((line) => {
-          return line.length > 80;
+          return (
+            line.length > 80 &&
+            !line.startsWith('* http')
+          );
         })
         .length;
     }

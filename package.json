@@ -40,7 +40,7 @@
     "path-browserify": "^1.0.1",
     "postcss": "^8.5.35",
     "pretty-ms": "^10.0.0",
-    "sass": "^2.1.0",
+    "sass": "^2.2.0",
     "string_decoder": "^1.4.0",
     "vue": "^3.5.48",
     "vue-doxen": "^0.13.5",
@@ -76,7 +76,7 @@
   "devEngines": {
     "runtime": {
       "name": "node",
-      "version": "26.15.0"
+      "version": "26.15.1"
     },
     "packageManager": {
       "name": "npm",
