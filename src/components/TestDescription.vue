@@ -171,6 +171,17 @@ export default {
         .split('\n');
     },
     descriptionRequiresTrim: function () {
+      const length = this.descriptionLines.length;
+      const lastLine = this.descriptionLines[length - 1];
+      const secondToLastLine = this.descriptionLines[length - 2];
+      if (lastLine.startsWith('* ') && secondToLastLine.trim() === '') {
+      return this.descriptionLines
+        .slice(0, -3)
+        .filter((line) => {
+          return line.length !== line.trim().length;
+        })
+        .length;
+      }
       return this.descriptionLines
         .slice(0, -1)
         .filter((line) => {
