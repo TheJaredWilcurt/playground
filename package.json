@@ -30,7 +30,7 @@
     "csskit": "^0.0.44-canary.202612230314",
     "cssnano": "^10.2.0",
     "csso": "^5.0.5",
-    "diff": "^9.0.0",
+    "diff": "^10.0.1",
     "esbuild-wasm": "^0.28.2",
     "fflate": "^0.8.4",
     "highlight.js": "^11.13.0",
