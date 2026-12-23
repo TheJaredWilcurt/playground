@@ -32,6 +32,7 @@ export const categories = [
   'nesting',
   'page',
   'property',
+  'random',
   'scope',
   'selectors',
   'selectors-advanced',
