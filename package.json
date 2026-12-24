@@ -23,7 +23,7 @@
     "@codemirror/view": "^6.44.4",
     "@sarap422/font-dinish": "^1.0.6",
     "@shikijs/langs": "^4.8.2",
-    "@thejaredwilcurt/csslop": "^0.0.81",
+    "@thejaredwilcurt/csslop": "^0.0.82",
     "buffer": "^6.0.3",
     "clean-css": "^5.3.3",
     "codemirror": "^6.0.2",
@@ -61,7 +61,7 @@
     "eslint-plugin-vuejs-accessibility": "^2.6.3",
     "globals": "^17.15.1",
     "shiki": "^4.8.2",
-    "vite": "^8.4.5",
+    "vite": "^8.4.6",
     "vite-plugin-node-polyfills": "^0.28.0",
     "vite-plugin-vue-devtools": "^8.2.1"
   },
